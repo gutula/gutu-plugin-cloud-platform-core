@@ -1,0 +1,9 @@
+{
+  "name": "@gutu-plugin/cloud-platform-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./framework/builtin-plugins/cloud-platform-core/src/host-plugin/index.ts"
+  }
+}
